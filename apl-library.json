@@ -2,7 +2,7 @@
   "name": "persim",
   "package": "persim",
   "version": "1.0.0",
-  "title": "مكتبة persim — مكتبة persim للغة APL للغة APL",
+  "title": "مكتبة persim للغة APL",
   "description": "مكتبة persim للغة APL. كلمات عربية للغة APL تلف حزمة persim.",
   "entry": "persim_funcs.py",
   "license": "PSF-2.0",
