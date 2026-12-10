@@ -1,20 +1,20 @@
 {
-  "name": "persim",
-  "package": "persim",
-  "version": "1.0.0",
-  "title": "مكتبة persim للغة APL",
-  "description": "مكتبة persim للغة APL. كلمات عربية للغة APL تلف حزمة persim.",
-  "entry": "persim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "persim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "persim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-persim"
+ "name": "persim",
+ "package": "persim",
+ "version": "1.0.0",
+ "title": "مكتبة persim للغة APL",
+ "description": "مقارنة مخططات الثبات وتمثيلها بأسماء عربية: المسافات والنوى والرسوم.",
+ "entry": "persim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "persim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "persim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-persim"
 }
